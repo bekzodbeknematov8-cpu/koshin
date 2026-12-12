@@ -1,6 +1,6 @@
 # Koshin — rivojlanish jurnali
 
-Ishlayapti: 2026-12-12 10:28 UTC
+Ishlayapti: yo'q
 
 Keyingi bosqich: **hammasi tugadi** — endi foydalanuvchi sinovi va takliflar (pastdagi "Ochiq xatolar" ro'yxati)
 
@@ -28,6 +28,7 @@ Foydalanuvchi so'rovi (2026-11-26): "yanada yaxshila" — grafika, balans, yangi
 - [x] 7. (2026-11-27) "Musiqa asabni buzadi, o'zgartir" — musiqa butunlay qayta yozildi (sokin, tuzilgan kuylar)
 
 ## Hisobotlar
+- 2026-12-12 10:28 UTC: ochiq xatolar yo'q; umumiy tekshiruv — 105/105 test, smoke (kadr ~0.69 ms, internetsiz OK), E2E va sintaksis OK. Yangi ish qilinmadi.
 - 2026-12-12 05:28 UTC: ochiq xatolar yo'q; umumiy tekshiruv — 105/105 test, smoke (kadr ~0.94 ms, internetsiz OK), E2E va sintaksis OK. Yangi ish qilinmadi.
 - 2026-12-12 00:28 UTC: ochiq xatolar yo'q; umumiy tekshiruv — 105/105 test, smoke (kadr ~0.49 ms, internetsiz OK), E2E va sintaksis OK. Yangi ish qilinmadi.
 - 2026-12-11 20:28 UTC: ochiq xatolar yo'q; umumiy tekshiruv — 105/105 test, smoke (kadr ~0.92 ms, internetsiz OK), E2E OK. Yangi ish qilinmadi.
